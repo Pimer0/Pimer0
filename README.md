@@ -3,8 +3,6 @@
 
 <h1 align="center">Salut <img src="https://github.com/Pimer0/Assets/blob/main/Animation%20-%201721248085380.gif" width="60px">, je suis Paul !</h1> 
 
-Je suis Paul Mérandon, un développeur junior passionné par le développement logiciel et les nouvelles technologies.
-
 ## 🛠 Compétences
 ### Langages et frameworks
 [<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>]()
